@@ -27,3 +27,4 @@ This repository demonstrates how team members can collaborate on a project using
 
 ## Conclusion
 This project demonstrates repository creation, branch management, pull requests, team collaboration, and README documentation using GitHub.
+- Team Member 3: Documentation Contributor
