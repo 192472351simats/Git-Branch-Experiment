@@ -1,30 +1,20 @@
-# Team Project Repository
+# Git-Branch-Experiment
 
-## Project Title
-Team Collaboration Using Git and GitHub
+## Objective
+To create a GitHub repository and push README documentation.
 
 ## Project Description
-This repository demonstrates how team members can collaborate on a project using GitHub.
+This repository demonstrates basic GitHub operations, including repository management and README documentation.
 
-## Team Members
-- Team Member 1
-- Team Member 2
-
-## Technologies Used
-- Git
+## Tools Used
 - GitHub
 - Markdown
 
-## Branches
-- **main:** Contains the final project documentation.
-- **feature:** Contains feature-related changes.
-
-## Workflow
-1. Create branches for different tasks.
-2. Make changes in the respective branches.
-3. Create Pull Requests.
-4. Review and merge changes into the main branch.
+## Features
+- Repository creation
+- Branch management
+- Pull requests
+- README documentation
 
 ## Conclusion
-This project demonstrates repository creation, branch management, pull requests, team collaboration, and README documentation using GitHub.
-- Team Member 3: Documentation Contributor
+Successfully created and updated a README file in the existing GitHub repository.
